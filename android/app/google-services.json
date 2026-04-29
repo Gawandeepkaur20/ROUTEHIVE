@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "762591823057",
+    "project_id": "route-hive-9d5a5",
+    "storage_bucket": "route-hive-9d5a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:762591823057:android:24d7316aca0a7a5b8971f0",
+        "android_client_info": {
+          "package_name": "com.example.routehive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkoJU1tFUezqKZtwAKe1asLjkii9uNDx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
